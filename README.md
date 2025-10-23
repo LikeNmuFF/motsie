@@ -9,10 +9,9 @@
 
 *A beautiful, interactive web experience to celebrate your special moments together*
 
-[![Demo](https://img.shields.io/badge/🎮-Live_Demo-8A2BE2?style=for-the-badge)](https://your-demo-link.com)
-[![Customize](https://img.shields.io/badge/✨-Customize_Now-FF6B6B?style=for-the-badge)](#-quick-customization)
 
-![Project Preview](https://likenmuff.github.io/motsie/)
+
+https://likenmuff.github.io/motsie/
 
 </div>
 
